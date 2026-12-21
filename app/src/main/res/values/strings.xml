@@ -1,0 +1,177 @@
+<resources>
+    <string name="app_name">LIVINXSTUDIO</string>
+
+    <!-- Menús Principales (Estilo Photoshop) -->
+    <string name="menu_file">Archivo</string>
+    <string name="menu_edit">Editar</string>
+    <string name="menu_image">Imagen</string>
+    <string name="menu_layer">Capa</string>
+    <string name="menu_select">Selección</string>
+    <string name="menu_filter">Filtro</string>
+    <string name="menu_view">Vista</string>
+    <string name="menu_window">Ventana</string>
+    <string name="menu_help">Ayuda</string>
+
+    <!-- Acciones de Archivo -->
+    <string name="action_new">Nuevo…</string>
+    <string name="action_open">Abrir…</string>
+    <string name="action_save">Guardar</string>
+    <string name="action_save_as">Guardar como…</string>
+    <string name="action_export">Exportar…</string>
+    <string name="action_export_quick_png">Exportación rápida como PNG</string>
+    <string name="action_gallery">Galería de proyectos</string>
+    <string name="action_close">Cerrar</string>
+
+    <!-- Acciones de Edición -->
+    <string name="action_undo">Deshacer</string>
+    <string name="action_redo">Rehacer</string>
+    <string name="action_cut">Cortar</string>
+    <string name="action_copy">Copiar</string>
+    <string name="action_paste">Pegar</string>
+    <string name="action_free_transform">Transformación libre</string>
+    <string name="action_generative_fill">Relleno generativo (IA)</string>
+    <string name="action_preferences">Preferencias…</string>
+
+    <!-- Acciones de Imagen -->
+    <string name="action_adjustments">Ajustes</string>
+    <string name="action_brightness_contrast">Brillo / Contraste…</string>
+    <string name="action_hue_saturation">Tono / Saturación…</string>
+    <string name="action_curves">Curvas…</string>
+    <string name="action_canvas_size">Tamaño de lienzo…</string>
+    <string name="action_flip_horizontal">Voltear lienzo horizontal</string>
+    <string name="action_flip_vertical">Voltear lienzo vertical</string>
+    <string name="action_rotate_90_cw">Rotar 90° a la derecha</string>
+    <string name="action_rotate_90_ccw">Rotar 90° a la izquierda</string>
+    <string name="action_rotate_180">Rotar 180°</string>
+
+    <!-- Acciones de Capa -->
+    <string name="action_new_layer">Nueva capa</string>
+    <string name="action_new_text_layer">Nueva capa de texto</string>
+    <string name="action_new_folder">Nuevo grupo de capas</string>
+    <string name="action_duplicate_layer">Duplicar capa</string>
+    <string name="action_delete_layer">Eliminar capa</string>
+    <string name="action_add_mask">Añadir máscara de capa</string>
+    <string name="action_merge_down">Combinar hacia abajo</string>
+    <string name="action_flatten_image">Acoplar imagen</string>
+    <string name="action_lock_alpha">Bloquear píxeles transparentes</string>
+    <string name="action_lock_layer">Bloquear capa</string>
+
+    <!-- Acciones de Selección -->
+    <string name="action_select_all">Todo</string>
+    <string name="action_deselect">Deseleccionar</string>
+    <string name="action_invert_selection">Invertir selección</string>
+
+    <!-- Acciones de Filtro -->
+    <string name="action_gaussian_blur">Desenfoque gaussiano…</string>
+    <string name="action_screentones">Tramas manga…</string>
+    <string name="action_manga_frames">Viñetas cómic…</string>
+
+    <!-- Acciones de Vista -->
+    <string name="action_fit_screen">Ajustar a pantalla</string>
+    <string name="action_actual_pixels">100%</string>
+    <string name="action_reset_rotation">Restablecer rotación (0°)</string>
+    <string name="action_focus_mode">Modo enfoque (Ocultar paneles)</string>
+    <string name="action_show_grid">Cuadrícula</string>
+    <string name="action_show_rulers">Reglas</string>
+
+    <!-- Herramientas -->
+    <string name="tool_move">Herramienta Mover (V)</string>
+    <string name="tool_transform">Transformación libre (Ctrl+T)</string>
+    <string name="tool_marquee">Marco de selección (M)</string>
+    <string name="tool_lasso">Lazo (L)</string>
+    <string name="tool_wand">Varita mágica (W)</string>
+    <string name="tool_brush">Pincel (B)</string>
+    <string name="tool_pencil">Lápiz</string>
+    <string name="tool_eraser">Borrador (E)</string>
+    <string name="tool_smudge">Dedo difuminador</string>
+    <string name="tool_clone">Tampón de clonar (S)</string>
+    <string name="tool_fill">Bote de pintura (G)</string>
+    <string name="tool_gradient">Degradado</string>
+    <string name="tool_eyedropper">Cuentagotas (I)</string>
+    <string name="tool_text">Texto horizontal (T)</string>
+    <string name="tool_shapes">Formas geométricas (U)</string>
+    <string name="tool_perspective">Guías de perspectiva</string>
+    <string name="tool_manga_panel">Viñeta cómic</string>
+    <string name="tool_speech_balloon">Globo de diálogo</string>
+    <string name="tool_manga_tones">Tramas de medios</string>
+    <string name="tool_hand">Mano (H)</string>
+    <string name="tool_zoom">Zoom (Z)</string>
+
+    <!-- Barra de Opciones Contextual -->
+    <string name="option_size">Tamaño:</string>
+    <string name="option_opacity">Opacidad:</string>
+    <string name="option_flow">Flujo:</string>
+    <string name="option_hardness">Dureza:</string>
+    <string name="option_smoothing">Suavizado:</string>
+    <string name="option_mode">Modo:</string>
+    <string name="option_tolerance">Tolerancia:</string>
+    <string name="option_antialias">Suavizar bordes</string>
+    <string name="option_all_layers">Muestrear todas las capas</string>
+    <string name="option_contiguous">Contiguo</string>
+    <string name="option_shape_fill">Relleno</string>
+    <string name="option_shape_stroke">Trazo</string>
+    <string name="option_stroke_width">Grosor:</string>
+    <string name="option_font_size">Tamaño fuente:</string>
+    <string name="option_align">Alineación:</string>
+    <string name="option_edit_text">Editar texto</string>
+
+    <!-- Paneles del Dock Derecho -->
+    <string name="panel_layers">Capas</string>
+    <string name="panel_color">Color</string>
+    <string name="panel_properties">Propiedades</string>
+    <string name="panel_history">Historial</string>
+    <string name="panel_brushes">Pinceles</string>
+    <string name="panel_animation">Animación</string>
+    <string name="panel_timelapse">Timelapse</string>
+    <string name="panel_tablet">Tableta y Lápiz</string>
+    <string name="panel_manga">Cómic / Manga</string>
+
+    <!-- Capas y Modos -->
+    <string name="layers_opacity">Opacidad:</string>
+    <string name="layers_fill">Relleno:</string>
+    <string name="layers_lock">Bloqueos:</string>
+    <string name="layers_new_layer">Nueva capa</string>
+    <string name="layers_new_group">Nuevo grupo</string>
+    <string name="layers_add_mask">Máscara de capa</string>
+    <string name="layers_duplicate">Duplicar</string>
+    <string name="layers_delete">Eliminar</string>
+
+    <!-- Barra de Estado Inferior -->
+    <string name="status_doc">Doc:</string>
+    <string name="status_ppi">300 ppp</string>
+    <string name="status_touch">Táctil</string>
+    <string name="status_stylus_active">Lápiz Stylus Activo</string>
+    <string name="status_pressure">Presión:</string>
+
+    <!-- Etiquetas Generales -->
+    <string name="coming_soon">Próximamente</string>
+    <string name="swap_colors">Conmutar colores frontal y de fondo (X)</string>
+    <string name="default_colors">Colores frontal y de fondo por defecto (D)</string>
+    <string name="collapse_panels">Colapsar paneles a iconos</string>
+    <string name="expand_panels">Expandir paneles</string>
+    <string name="detach_panel">Desacoplar a ventana flotante</string>
+
+    <!-- Studio 1.0 y Cambio de Diseño -->
+    <string name="design_classic">Diseño Clásico</string>
+    <string name="design_studio_1_0">Studio 1.0</string>
+    <string name="switch_to_studio_1_0">Cambiar a Studio 1.0</string>
+    <string name="switch_to_classic">Cambiar a Clásico</string>
+    <string name="mode_drawing">Dibujo</string>
+    <string name="mode_animation">Animación</string>
+    <string name="studio10_flip_canvas">Voltear lienzo</string>
+    <string name="studio10_sliders">Deslizadores</string>
+    <string name="studio10_onion_skin">Papel Cebolla</string>
+    <string name="studio10_new_cel">+ Cel</string>
+    <string name="studio10_new_track">+ Pista</string>
+    <string name="studio10_import_media">Importar</string>
+    <string name="studio10_export_anim">Exportar</string>
+
+    <!-- Estados de Trazo del Pincel (Dura / Regular / Suave / Difu) -->
+    <string name="brush_edge_state">Estado:</string>
+    <string name="brush_edge_dura">Dura</string>
+    <string name="brush_edge_regular">Regular</string>
+    <string name="brush_edge_suave">Suave</string>
+    <string name="brush_edge_difu">Difu</string>
+    <string name="export_abr">Exportar .ABR</string>
+    <string name="export_sut">Exportar .SUT</string>
+</resources>

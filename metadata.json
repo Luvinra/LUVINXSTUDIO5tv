@@ -1,0 +1,6 @@
+{
+  "name": "LIVINXSTUDIO",
+  "description": "Professional digital painting and illustration studio featuring multi-layer canvas, animation timeline, PSD import/export, and SUT/ABR brushes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
